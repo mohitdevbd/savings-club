@@ -31,7 +31,7 @@ const App: React.FC = () => {
   }, []);
 
   const handleLogin = (phone: string, pin: string) => {
-    // Admin Login (Hardcoded for demo)
+    // Admin Login (Hardcoded for sample)
     if (phone === '01000000000' && pin === '0000') {
       setSession({ role: 'ADMIN' });
       setLoginError(undefined);

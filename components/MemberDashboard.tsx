@@ -16,7 +16,7 @@ export const MemberDashboard: React.FC<Props> = ({ member, onLogout }) => {
   // Track last read time to manage notification red dot
   const [lastReadTime, setLastReadTime] = useState(() => {
     try {
-        const saved = localStorage.getItem('portfolio-demo:'+`notification_read_${member.id}`);
+        const saved = localStorage.getItem('portfolio-sample:'+`notification_read_${member.id}`);
         return saved ? parseInt(saved) : 0;
     } catch {
         return 0;
@@ -71,7 +71,7 @@ export const MemberDashboard: React.FC<Props> = ({ member, onLogout }) => {
           // User is opening the menu, mark all current items as read
           const now = Date.now();
           setLastReadTime(now);
-          localStorage.setItem('portfolio-demo:'+`notification_read_${member.id}`, now.toString());
+          localStorage.setItem('portfolio-sample:'+`notification_read_${member.id}`, now.toString());
       }
       setShowNotifications(!showNotifications);
   };

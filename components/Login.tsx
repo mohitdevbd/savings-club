@@ -74,8 +74,8 @@ export const Login: React.FC<Props> = ({ onLogin, error }) => {
 
             <div className="mt-8 pt-6 border-t border-gray-100 text-center">
                 <p className="text-xs text-gray-400 font-medium leading-relaxed">
-                    <span className="block mb-1">Demo Access:</span>
-                    Admin demo · 01000000000 / 0000
+                    <span className="block mb-1">Sample Access:</span>
+                    Admin sample · 01000000000 / 0000
                 </p>
             </div>
         </div>
