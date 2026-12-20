@@ -4,6 +4,21 @@
 
 Track monthly contributions and compare administrator and member views of a savings club ledger.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/savings-club/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/savings-club/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Savings Club — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/savings-club.jpg)](https://mohitdevbd.github.io/mohitdevbd/savings-club/)
+
+## Case study · Tracing a monthly savings entry
+
+**The challenge**  
+A club treasurer needs to explain how one payment affects a member’s balance before adopting a new record-keeping flow.
+
+**Design decisions**  
+I used an in-memory ledger with two sample roles so reviewers can enter a contribution, inspect its effect and repeat the exercise.
+
+**What you can verify**  
+Record a fictional payment, compare the balance before and after, then refresh. The reset makes the walkthrough repeatable without moving money.
+
 ## Try a monthly payment
 
 1. Select the administrator with `01000000000` and PIN `0000`.
